@@ -1,0 +1,1 @@
+This repository serves as a main directory, depending on later decisions this repo may be deleted and my profile "Dylan-T120" will serve as the directory. For now projects will be created in separate repos and folders in this repo will hold a link to the project repo
